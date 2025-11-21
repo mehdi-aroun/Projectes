@@ -17,7 +17,8 @@ public class Exercici4 {
             System.out.println("No l'has encertat. El número correcte era: " + random);
         }
 
+        System.out.println("Gràcies per jugar!");
+
         llegir.close();
     }    
 }
-// Mehdi lbor9adi
